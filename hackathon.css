@@ -1,0 +1,174 @@
+.Trangchu {
+    background-color: rgb(39, 39, 87);
+    width: 100%;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.khampha {
+    background-color: rgba(154, 85, 164, 0.928);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    height: 200px;
+    position: relative;
+}
+.khampha b {
+    font-size: 15px;
+    border-radius: 50px;
+    background-color: rgb(211, 145, 156);
+    padding: 5px;
+}
+.khampha b:hover {
+    background-color:rgb(206, 114, 206) ;
+    color: white;
+    
+    transition: 0.5s;
+}
+.khampha i {
+    font-size: 100px;
+    color: yellow;
+    position: absolute;
+    left: 50px;
+    top: 0.005px;
+
+
+}
+.khampha strong {
+    font-size: 100px;
+    color:yellow;
+    position: absolute;
+    right: 50px;
+    top: 50px;
+}
+.saotho {
+    background-color: rgb(105, 105, 196);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    border: rgb(105, 105, 196) solid 2px;
+    width: 70%;
+}
+.saotho:hover {
+    border-color: pink;
+}
+.saohoa {
+    background-color: rgb(105, 105, 196);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+     border: rgb(105, 105, 196) solid 2px;
+     width: 70%;
+
+}
+.saohoa:hover {
+    border-color: pink;
+}
+.traidat {
+    background-color: rgb(105, 105, 196);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+     border: rgb(105, 105, 196) solid 2px;
+        width: 70%;
+
+}
+.traidat:hover {
+    border-color: pink;
+}
+h2 {
+    color: yellow;
+    text-align: center;
+}
+.bangsosanh {
+    text-align: center;
+    margin: auto;
+    width: 80%;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(71, 78, 203);
+}
+.bangsosanh th {
+    background-color: blueviolet;
+    color: white;
+   
+    font-size: 20px;
+}
+.bangsosanh td {
+    background-color: rgb(71, 78, 203);
+    color: white;
+    font-size: 18px;
+}
+.bangsosanh tr :hover {
+    background-color: rgb(135, 138, 166);
+    transition: 0.5s;
+}
+.slogan {
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid rgb(198, 51, 122);
+    background-color: rgb(198, 51, 122);
+    border-radius: 20px;
+     height: 50px;
+     width: 80%;
+}
+.dangki {
+    
+    margin: auto;
+    width: 50%;
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgb(85, 89, 175);
+    color: white;
+}
+.dangki label {
+    color:  yellow;
+    display: block;
+}
+.dangki input {
+    width: 80%;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    display: block;
+    background-color: rgb(85, 89, 175);
+}
+dangki textarea {
+    width: 80%;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    display: block;
+    background-color: rgb(85, 89, 175);
+}
+.dangki button {
+    background-color: rgb(235, 24, 231);
+    color: rgb(251, 247, 247);
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    
+}
+.cuoitrang {
+    text-align: center;
+    color: white;
+    margin: 20px;
+    padding: 10px;
+    border-top: 2px solid white;
+}
+
+
